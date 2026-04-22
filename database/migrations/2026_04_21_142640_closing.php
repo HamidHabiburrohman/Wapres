@@ -8,17 +8,18 @@ return new class extends Migration
 {
     public function up(): void
     {
-        Schema::create('prospek', function (Blueprint $table) {
+        Schema::create('closing', function (Blueprint $table) {
             $table->id();
             $table->foreignId('id_perusahaan')->constrained('perusahaans')->onDelete('cascade');
-            $table->text('keterangan')->nullable();
-            $table->date('tanggal_prospek')->nullable();
+            $table->string('produk_dibeli');
+            $table->date('tanggal_pembelian');
+            $table->date('tanggal_pengiriman')->nullable();
             $table->timestamps();
         });
     }
 
     public function down(): void
     {
-        Schema::dropIfExists('prospek');
+        Schema::dropIfExists('closing');
     }
 };

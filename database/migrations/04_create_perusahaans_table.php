@@ -13,10 +13,8 @@ return new class extends Migration
             $table->string('nama_perusahaan', 200);
             $table->string('no_tlp', 20);
             $table->text('alamat');
-            $table->string('gmaps_url')->nullable();
-            $table->enum('status_promosi', ['Belum Dihubungi', 'Tertarik', 'Tidak Tertarik', 'Closing'])->default('Belum Dihubungi');
-            $table->date('tanggal_closing')->nullable();
-            $table->text('keterangan')->nullable();
+            $table->string('kategori', 100)->default('Admin');
+            $table->text('gmaps_url')->nullable();
             $table->timestamps();
         });
     }

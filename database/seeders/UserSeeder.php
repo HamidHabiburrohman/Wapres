@@ -11,17 +11,17 @@ class UserSeeder extends Seeder
     public function run(): void
     {
         User::create([
-            'name' => 'Administrator',
+            'name' => 'Admin Valtekindo',
             'email' => 'admin@valtekindo.com',
-            'password' => Hash::make('password123'),
-            'role' => 'admin'
+            'password' => Hash::make('password'),
+            'role' => 'admin',
         ]);
-        
+
         User::create([
             'name' => 'Sales Marketing',
             'email' => 'sales@valtekindo.com',
-            'password' => Hash::make('password123'),
-            'role' => 'sales'
+            'password' => Hash::make('password'),
+            'role' => 'sales',
         ]);
     }
 }

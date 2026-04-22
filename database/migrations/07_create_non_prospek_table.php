@@ -12,7 +12,7 @@ return new class extends Migration
             $table->id();
             $table->foreignId('id_perusahaan')->constrained('perusahaans')->onDelete('cascade');
             $table->text('alasan')->nullable();
-            $table->date('tanggal_non_prospek')->nullable();
+            $table->date('tanggal_non_prospek');
             $table->timestamps();
         });
     }

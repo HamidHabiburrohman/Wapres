@@ -3,10 +3,19 @@
 namespace App\Http\Controllers;
 
 use App\Models\Closing;
+use App\Models\Perusahaan;
 use Illuminate\Http\Request;
 
 class ClosingController extends Controller
 {
+    public function index()
+    {
+        $perusahaans = Perusahaan::all();
+        $closingData = Closing::with('perusahaan')->latest()->get();
+        
+        return view('input.closing', compact('perusahaans', 'closingData'));
+    }
+    
     public function store(Request $request)
     {
         $request->validate([

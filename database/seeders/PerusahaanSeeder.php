@@ -36,21 +36,35 @@ class PerusahaanSeeder extends Seeder
                 'no_tlp' => '021-5553456',
                 'alamat' => 'Jl. Gatot Subroto No. 90, Jakarta',
                 'kategori' => 'Admin',
-                'gmaps_url' => ''  // Diganti jadi string kosong, bukan null
+                'gmaps_url' => null
             ],
             [
                 'nama_perusahaan' => 'PT. Mineral Alam',
                 'no_tlp' => '022-5557890',
                 'alamat' => 'Jl. Raya Tambang No. 12, Bandung',
                 'kategori' => 'Pertambangan',
-                'gmaps_url' => ''  // Diganti jadi string kosong, bukan null
+                'gmaps_url' => null
             ],
             [
                 'nama_perusahaan' => 'PT. Olefin Cemerlang',
                 'no_tlp' => '031-5552345',
                 'alamat' => 'Jl. Raya Plastik No. 34, Surabaya',
                 'kategori' => 'Plastik',
-                'gmaps_url' => ''  // Diganti jadi string kosong, bukan null
+                'gmaps_url' => null
+            ],
+            [
+                'nama_perusahaan' => 'PT. Sumber Makmur',
+                'no_tlp' => '021-5556789',
+                'alamat' => 'Jl. Thamrin No. 89, Jakarta',
+                'kategori' => 'Admin',
+                'gmaps_url' => null
+            ],
+            [
+                'nama_perusahaan' => 'PT. Batubara Prima',
+                'no_tlp' => '022-5554321',
+                'alamat' => 'Jl. Tambang No. 7, Bandung',
+                'kategori' => 'Pertambangan',
+                'gmaps_url' => null
             ],
         ];
 

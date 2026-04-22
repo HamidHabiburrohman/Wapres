@@ -16,31 +16,26 @@ class Perusahaan extends Model
         'gmaps_url'
     ];
     
-    // Relasi ke tabel prospek
     public function prospek()
     {
         return $this->hasOne(Prospek::class, 'id_perusahaan');
     }
     
-    // Relasi ke tabel non_prospek
     public function nonProspek()
     {
         return $this->hasOne(NonProspek::class, 'id_perusahaan');
     }
     
-    // Relasi ke tabel closing
     public function closing()
     {
         return $this->hasOne(Closing::class, 'id_perusahaan');
     }
     
-    // Relasi ke tabel laporan
     public function laporans()
     {
         return $this->hasMany(Laporan::class, 'id_perusahaan');
     }
     
-    // Helper untuk mendapatkan status
     public function getStatusAttribute()
     {
         if ($this->closing) {
@@ -53,7 +48,6 @@ class Perusahaan extends Model
         return 'Belum Ditentukan';
     }
     
-    // Badge status untuk tampilan
     public function getStatusBadgeAttribute()
     {
         return match($this->status) {
@@ -64,7 +58,6 @@ class Perusahaan extends Model
         };
     }
     
-    // Badge kategori
     public function getKategoriBadgeAttribute()
     {
         return match($this->kategori) {
